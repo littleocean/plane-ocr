@@ -1,0 +1,30 @@
+﻿# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build outputs
+build/
+dist/
+*.spec
+*.zip
+
+# Runtime/debug outputs
+debug_images/
+original_backup/
+models/
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.heic
+*.bmp
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+tools/
